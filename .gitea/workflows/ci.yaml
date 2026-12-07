@@ -34,6 +34,6 @@ jobs:
           args: test
 
       - name: Check formatting
-        uses: docker://ghcr.io/biomejs/biome:2.6.9@sha256:2809acfa55df93af76bc6b9484006fac20b96f475ef342cc21f5c9fd3ec00fd2
+        uses: docker://ghcr.io/biomejs/biome:2.6.10@sha256:c80979f52821ead44985db66b9d5ccdabf6336e6cff29193aad1d72f63fb1872
         with:
           args: format .
